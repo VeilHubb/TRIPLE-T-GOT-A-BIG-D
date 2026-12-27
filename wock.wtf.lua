@@ -6,18 +6,18 @@ local teleportService = game:GetService("TeleportService")
 local rayfield = loadstring(game:HttpGet("https://raw.githubusercontent.com/SiriusSoftwareLtd/Rayfield/main/source.lua"))()
 
 local wockWtfWindow = rayfield:CreateWindow({
-  Name = "WOCK CRACKED",
+  Name = "TRIPLE T GOT A BIG D",
   Icon = "code-xml",
   LoadingTitle = "WOCK CRACKED",
   LoadingSubtitle = "By Tung Tung Tung Sahur",
   Theme = "Amethyst",
-  ConfigurationSaving = { Enabled = false, FolderName = nil, FileName = "wock.wtf" },
+  ConfigurationSaving = { Enabled = false, FolderName = nil, FileName = "TRIPLE T GOT A BIG D" },
   Discord = { Enabled = false, Invite = "dmHYZfMXZR", RememberJoins = true },
   KeySystem = true,
   KeySettings = {
-    Title = "Developers: Wock, Dazz, Yxllxws",
+    Title = "Developers: Tung Tung Tung Sahur , Strawberry Elephant , Headless Horseman",
     Subtitle = "Key System",
-    Note = "Subscribe to wockgzzly On YouTube, Join the Discord server",
+    Note = "Subscribe to Triple T On YouTube, Join the Discord server",
     FileName = "Key",
     SaveKey = false,
     GrabKeyFromSite = true,
@@ -29,7 +29,7 @@ local wockWtfWindow = rayfield:CreateWindow({
 })
 
 rayfield:Notify({
-  Title = "Executed wock.wtf",
+  Title = "Executed TRIPLE T GOT A BIG D",
   Content = "South Bronx The Trenches",
   Duration = 4.5,
   Image = "replace-all",
